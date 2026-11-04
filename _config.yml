@@ -1,0 +1,21 @@
+title: 本草綱目 原文と生薬の気味・主治の訳
+description: 李時珍『本草綱目』の全文（中醫笈成本）と，生薬652見出しの気味・主治の日本語訳と解説
+lang: ja
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
