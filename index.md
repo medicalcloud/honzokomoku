@@ -9,7 +9,7 @@ title: 目次
 - 訳：[訳の一覧](訳/index.md)（医療用漢方エキス剤の生薬，一般用漢方製剤の承認基準の生薬，公開した古典の方に名が出る生薬の順）
 - 作り方・資料：[README（GitHub）](https://github.com/medicalcloud/honzokomoku#readme)
 - 全データ（Markdown＋YAML）：[GitHub medicalcloud/honzokomoku](https://github.com/medicalcloud/honzokomoku)
-- 姉妹編：[傷寒論](https://medicalcloud.github.io/shokanron/)，[金匱要略](https://medicalcloud.github.io/kinkiyoryaku/)，[黄帝内経](https://medicalcloud.github.io/koteidaikei/)，[難経](https://medicalcloud.github.io/nangyo/)，[神農本草経](https://medicalcloud.github.io/shinnohonzokyo/)，[和剤局方](https://medicalcloud.github.io/wazaikyokuho/)，[薬徴](https://medicalcloud.github.io/yakucho/)，[山海経](https://medicalcloud.github.io/sengaikyo/)，[脾胃論](https://medicalcloud.github.io/hiiron/)，[内外傷弁惑論](https://medicalcloud.github.io/naigaishobenwakuron/)，[二十四史の医療の記事](https://medicalcloud.github.io/24shi/)
+- 姉妹編：[傷寒論](https://medicalcloud.github.io/shokanron/)，[金匱要略](https://medicalcloud.github.io/kinkiyoryaku/)，[黄帝内経](https://medicalcloud.github.io/koteidaikei/)，[難経](https://medicalcloud.github.io/nangyo/)，[神農本草経](https://medicalcloud.github.io/shinnohonzokyo/)，[和剤局方](https://medicalcloud.github.io/wazaikyokuho/)，[薬徴](https://medicalcloud.github.io/yakucho/)，[山海経](https://medicalcloud.github.io/sengaikyo/)，[脾胃論](https://medicalcloud.github.io/hiiron/)，[内外傷弁惑論](https://medicalcloud.github.io/naigaishobenwakuron/)，[二十四史の医療の記事](https://medicalcloud.github.io/24shi/)、[温熱論・湿熱病篇](https://medicalcloud.github.io/onnetsuron/)
 
 ## 原文（巻ごと）
 
